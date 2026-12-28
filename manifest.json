@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "updated": "2026-12-28T21:15:46Z",
+  "updated": "2026-12-28T21:29:53Z",
   "launcher": {
-    "version": "1.0.0",
-    "url": "https://github.com/Malfacto/jetlauncher/releases/download/launcher-1.0.0/JETLAUNCHER.exe",
-    "sha256": "fa440402b40882f39b42d8ebe1376278519ba0b6ae47c99549d6b93e81bb9e83",
+    "version": "1.0.1",
+    "url": "https://github.com/Malfacto/jetlauncher/releases/download/launcher-1.0.1/JETLAUNCHER.exe",
+    "sha256": "112befc33346e17e56a1aad042592b6cba1b071f7df04b42cc78fdb4ff459095",
     "size": 1636352
   },
   "packs": []
