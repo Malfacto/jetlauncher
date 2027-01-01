@@ -1,11 +1,146 @@
 {
   "schema": 1,
-  "updated": "2027-01-01T00:11:55Z",
+  "updated": "2027-01-01T00:31:35Z",
   "launcher": {
     "version": "1.0.2",
     "url": "https://github.com/Malfacto/jetlauncher/releases/download/launcher-1.0.2/JETLAUNCHER.exe",
     "sha256": "784a361aee3f1e22125754ca8c10218414b156c5da11940dcdb91523b8b8c134",
     "size": 1760256
   },
-  "packs": []
+  "packs": [
+    {
+      "id": "hereafter",
+      "name": "Hereafter",
+      "tagline": "Decades after the war was won. The heroes are old or gone, the demons are scattered and still lethal, and people have started to forget.",
+      "glyphs": "ᚠᚢᚦᚨᚱᚲᚷᚹᚺᚾᛁᛃᛇᛈᛉᛊᛏᛒᛖᛗᛚᛜᛞᛟ",
+      "minecraft": "1.21.1",
+      "neoforge": "21.1.251",
+      "memoryMb": 4096,
+      "server": {
+        "memoryMb": 6144,
+        "admin": "A new world waits for an admin to join and decide how it begins.",
+        "properties": {
+          "level-type": "hereafter:continent"
+        }
+      },
+      "release": {
+        "id": "hereafter-0.1.0-20270101-003029",
+        "label": "0.1.0",
+        "date": "2027-01-01T00:31:35Z",
+        "notes": "The first public release of Hereafter. Make a character, wake up in one of the towns, and learn magic or a way of fighting. If you host a server, a new world waits for an admin to join and decide how it begins.",
+        "files": [
+          {
+            "path": "mods/hereafter-0.1.0.jar",
+            "url": "https://github.com/Malfacto/jetlauncher/releases/download/hereafter-0.1.0-20270101-003029/hereafter-0.1.0.jar",
+            "sha256": "20296e16b8076c9ddd5435d4e3eb881e039782046ca3bf1a29660b12014b89a4",
+            "size": 67284376,
+            "patches": []
+          },
+          {
+            "path": "mods/bettercombat-neoforge-2.4.0+1.21.1.jar",
+            "url": "https://cdn.modrinth.com/data/5sy6g3kz/versions/VhIOvcXP/bettercombat-neoforge-2.4.0%2B1.21.1.jar",
+            "sha256": "0446e9faa98b764ba010ac31e337d14ac96bbb2fbfeff9b599e1efd510dfde5a",
+            "size": 1045389
+          },
+          {
+            "path": "mods/cloth-config-15.0.140-neoforge.jar",
+            "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/izKINKFg/cloth-config-15.0.140-neoforge.jar",
+            "sha256": "65e722e0d98431a07c45f8bdd8d529a217cc8c175fde1740248bd5c1b4f3c0d4",
+            "size": 1163890
+          },
+          {
+            "path": "mods/player-animation-lib-forge-2.0.4+1.21.1.jar",
+            "url": "https://cdn.modrinth.com/data/gedNE4y2/versions/HJZB6bmA/player-animation-lib-forge-2.0.4%2B1.21.1.jar",
+            "sha256": "dbe5de45f5cd60c0e5e47af14e6d564534a98456e973cf670cb881f6938eee92",
+            "size": 203149
+          },
+          {
+            "path": "mods/photon-neoforge-1.21.1-2.2.6.a-all.jar",
+            "url": "https://cdn.modrinth.com/data/gzevkJbM/versions/tetEnlBj/photon-neoforge-1.21.1-2.2.6.a-all.jar",
+            "sha256": "d007578c440c8615755d9ab08724089df43e0d72479c039d20d7a98022779ea4",
+            "size": 4922168
+          },
+          {
+            "path": "mods/ldlib2-neoforge-1.21.1-2.2.40-all.jar",
+            "url": "https://cdn.modrinth.com/data/B1CBVXHX/versions/A8dTTrXo/ldlib2-neoforge-1.21.1-2.2.40-all.jar",
+            "sha256": "946756156d0b52b1abb261cd17e191aa65a4a072b4d975fc54a98f6094a3115f",
+            "size": 7465299
+          },
+          {
+            "path": "mods/kilagraph-neoforge-1.21.1-21.1.0.14.jar",
+            "url": "https://cdn.modrinth.com/data/zZO0N3W6/versions/8hiE8Cf5/kilagraph-neoforge-1.21.1-21.1.0.14.jar",
+            "sha256": "2e5de4d02ad363a3f11696cf713d98e600de89f4f1e2d3a15a54f8385bc6c857",
+            "size": 2284607
+          },
+          {
+            "path": "mods/ParCool-1.21.1-4.0.0.5.jar",
+            "url": "https://cdn.modrinth.com/data/Fsvx2bdR/versions/GbbDlZKy/ParCool-1.21.1-4.0.0.5.jar",
+            "sha256": "9b9fe4d5af3ade295edd1dfc04eb983982a22bd266b5dd34112e0243518a912d",
+            "size": 1166367
+          },
+          {
+            "path": "mods/curios-neoforge-9.5.1+1.21.1.jar",
+            "url": "https://cdn.modrinth.com/data/vvuO3ImH/versions/yohfFbgD/curios-neoforge-9.5.1%2B1.21.1.jar",
+            "sha256": "a45df2125c26219974aba7507ffc9afe7b83acc941a386af3faacb1cc0056fde",
+            "size": 410690
+          },
+          {
+            "path": "mods/icys-better-horses-2.5.1-neo-1.21.1.jar",
+            "url": "https://cdn.modrinth.com/data/XlUm5I57/versions/nxkGoCEz/icys-better-horses-2.5.1-neo-1.21.1.jar",
+            "sha256": "7fe903682dee59c64063e5b79ca0178e955d416d046be1aebfafa3017024305f",
+            "size": 8101055
+          },
+          {
+            "path": "mods/epic-knights-1.21.1-neoforge-10.15.jar",
+            "url": "https://cdn.modrinth.com/data/L6jvzao4/versions/M7FgVH11/epic-knights-1.21.1-neoforge-10.15.jar",
+            "sha256": "35bc2106aefaa471021858970a297ac7260e5a87db33ab3df7af5bf47c392e50",
+            "size": 2818976
+          },
+          {
+            "path": "mods/armoroftheages-neoforge-1.21.1-1.5.10.jar",
+            "url": "https://cdn.modrinth.com/data/vEgtiJIY/versions/p8G3gWwF/armoroftheages-neoforge-1.21.1-1.5.10.jar",
+            "sha256": "0435f7cb0d07f6ed12d4b808163dd253541ec8e209a07001c43a1ee461cd7ad6",
+            "size": 554516
+          },
+          {
+            "path": "mods/fantasy_armor-neoforge-1.2.4-1.21.1.jar",
+            "url": "https://cdn.modrinth.com/data/oVmpjYQ5/versions/Ibkb2q3C/fantasy_armor-neoforge-1.2.4-1.21.1.jar",
+            "sha256": "4c4c6445ba2db91477db50dd6b8226beafe48a3430fffa6e0731e0ac937073a5",
+            "size": 537069
+          },
+          {
+            "path": "mods/immersive_armors-1.7.6+1.21.1-neoforge.jar",
+            "url": "https://cdn.modrinth.com/data/eE2Db4YU/versions/B2YtQYCh/immersive_armors-1.7.6%2B1.21.1-neoforge.jar",
+            "sha256": "e9b6f1975ca5e1d92d73f60c5a86fe2d45d6be43497e3c1d013afe495e298ccc",
+            "size": 1274167
+          },
+          {
+            "path": "mods/geckolib-neoforge-1.21.1-4.9.3.jar",
+            "url": "https://cdn.modrinth.com/data/8BmcQJ2H/versions/Grwn5rUB/geckolib-neoforge-1.21.1-4.9.3.jar",
+            "sha256": "20a1995e4074f387ff549e2c57ea79dd7d41ee83c6afb9dd6a6e840e592d1c47",
+            "size": 634531
+          },
+          {
+            "path": "mods/architectury-13.0.11-neoforge.jar",
+            "url": "https://cdn.modrinth.com/data/lhGA9TYQ/versions/1IiqEQGl/architectury-13.0.11-neoforge.jar",
+            "sha256": "9cc92f2c09533fc5482c60f993bd891c655a0e32b637037cdcb7c2b23adedeeb",
+            "size": 584734
+          },
+          {
+            "path": "mods/yet_another_config_lib_v3-3.8.2+1.21.1-neoforge.jar",
+            "url": "https://cdn.modrinth.com/data/1eAoo2KR/versions/7TVdVtxF/yet_another_config_lib_v3-3.8.2%2B1.21.1-neoforge.jar",
+            "sha256": "b5c30321b46cfaa521645a04aff89d2804d8167a25bb23ad4b1ae8da73093a2f",
+            "size": 1118651
+          }
+        ],
+        "jar": {
+          "path": "mods/hereafter-0.1.0.jar",
+          "url": "https://github.com/Malfacto/jetlauncher/releases/download/hereafter-0.1.0-20270101-003029/hereafter-0.1.0.jar",
+          "sha256": "20296e16b8076c9ddd5435d4e3eb881e039782046ca3bf1a29660b12014b89a4",
+          "size": 67284376
+        }
+      },
+      "history": []
+    }
+  ]
 }
