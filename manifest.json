@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2027-01-01T00:31:35Z",
+  "updated": "2027-01-01T18:50:46Z",
   "launcher": {
     "version": "1.0.2",
     "url": "https://github.com/Malfacto/jetlauncher/releases/download/launcher-1.0.2/JETLAUNCHER.exe",
@@ -24,17 +24,24 @@
         }
       },
       "release": {
-        "id": "hereafter-0.1.0-20270101-003029",
-        "label": "0.1.0",
-        "date": "2027-01-01T00:31:35Z",
-        "notes": "The first public release of Hereafter. Make a character, wake up in one of the towns, and learn magic or a way of fighting. If you host a server, a new world waits for an admin to join and decide how it begins.",
+        "id": "hereafter-0.1.0-20270101-184856",
+        "label": "0.1.0 build 2",
+        "date": "2027-01-01T18:50:46Z",
+        "notes": "- Every starting place has its own opening: an arrival, a guide, a first fight and a room of your own.\n- Monsters fight by the same rules as you. Block, parry and dodge them.\n- Dungeons go deeper. Each depth is harder and pays more, and you lose it if you die down there.\n- Townspeople have daily routines and remember you. Rent a room, hire companions, take a coach between towns.\n- Characters' names show over their heads and in messages.\n- Drinking from rivers works on servers.\n- The size of the screen's bars can be changed in the Mods menu. The horse key is now Y.\n- Fixed: a server could hang while stopping and lose what was not saved.\nServers and players need to update together. Running a server on the old version? Have everyone leave, wait a minute, type save-all flush, then stop it, and back up the world before you update.",
         "files": [
           {
             "path": "mods/hereafter-0.1.0.jar",
-            "url": "https://github.com/Malfacto/jetlauncher/releases/download/hereafter-0.1.0-20270101-003029/hereafter-0.1.0.jar",
-            "sha256": "20296e16b8076c9ddd5435d4e3eb881e039782046ca3bf1a29660b12014b89a4",
-            "size": 67284376,
-            "patches": []
+            "url": "https://github.com/Malfacto/jetlauncher/releases/download/hereafter-0.1.0-20270101-184856/hereafter-0.1.0.jar",
+            "sha256": "620de5705e125edd0923c87f0cd6dbd22eff2066fcfe8301bf696888116ac8ad",
+            "size": 67638803,
+            "patches": [
+              {
+                "from": "20296e16b8076c9ddd5435d4e3eb881e039782046ca3bf1a29660b12014b89a4",
+                "url": "https://github.com/Malfacto/jetlauncher/releases/download/hereafter-0.1.0-20270101-184856/from-20296e16b807.patch",
+                "sha256": "0720fd898cc1e06a1438c0d7cd8502e4c1565715d56b39d8ec006f0ffff10859",
+                "size": 12166807
+              }
+            ]
           },
           {
             "path": "mods/bettercombat-neoforge-2.4.0+1.21.1.jar",
@@ -135,12 +142,25 @@
         ],
         "jar": {
           "path": "mods/hereafter-0.1.0.jar",
-          "url": "https://github.com/Malfacto/jetlauncher/releases/download/hereafter-0.1.0-20270101-003029/hereafter-0.1.0.jar",
-          "sha256": "20296e16b8076c9ddd5435d4e3eb881e039782046ca3bf1a29660b12014b89a4",
-          "size": 67284376
+          "url": "https://github.com/Malfacto/jetlauncher/releases/download/hereafter-0.1.0-20270101-184856/hereafter-0.1.0.jar",
+          "sha256": "620de5705e125edd0923c87f0cd6dbd22eff2066fcfe8301bf696888116ac8ad",
+          "size": 67638803
         }
       },
-      "history": []
+      "history": [
+        {
+          "id": "hereafter-0.1.0-20270101-003029",
+          "label": "0.1.0",
+          "date": "2027-01-01T00:31:35Z",
+          "notes": "The first public release of Hereafter. Make a character, wake up in one of the towns, and learn magic or a way of fighting. If you host a server, a new world waits for an admin to join and decide how it begins.",
+          "jar": {
+            "path": "mods/hereafter-0.1.0.jar",
+            "url": "https://github.com/Malfacto/jetlauncher/releases/download/hereafter-0.1.0-20270101-003029/hereafter-0.1.0.jar",
+            "sha256": "20296e16b8076c9ddd5435d4e3eb881e039782046ca3bf1a29660b12014b89a4",
+            "size": 67284376
+          }
+        }
+      ]
     }
   ]
 }
